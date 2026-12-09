@@ -1,0 +1,19 @@
+{
+  "format": "dsh-games-feed",
+  "version": 1,
+  "name": "caili5104-811229 的小游戏",
+  "author": "caili5104-811229",
+  "updatedAt": "2026-12-09T12:38:07.245Z",
+  "games": [
+    {
+      "slug": "penguin-fish",
+      "title": "企鹅接鱼",
+      "url": "penguin-fish/",
+      "cover": "penguin-fish/cover.jpg",
+      "dimension": "2d",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-09T12:38:07.245Z"
+    }
+  ],
+  "wall": null
+}
